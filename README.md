@@ -1,4 +1,4 @@
-[![Selected work: Mishraf, Rakeen Plus and Complaint Analytics screens](portfolio/assets/work-hero.png)](portfolio/README.md)
+[![Selected work: Mishraf, Rakeen Plus and Complaint Analytics screens](portfolio/assets/hero.png)](portfolio/README.md)
 
 ### Rayan
 
