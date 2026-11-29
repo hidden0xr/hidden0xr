@@ -1,6 +1,6 @@
 # Selected work
 
-I’m Rayan Safwan Filfilan, a Computer Science student in Makkah. My projects come from a simple question: **how could technology make a real service easier to operate, understand, and improve?**
+I’m Rayan, a Computer Science student in Makkah. My projects come from a simple question: **how could technology make a real service easier to operate, understand, and improve?**
 
 The links below are public case studies, not links to confidential application code. I describe the work accurately, distinguish prototypes from deployed systems, and note what still needs independent verification.
 

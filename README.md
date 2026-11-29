@@ -1,6 +1,6 @@
 [![Selected work: Mishraf, Rakeen Plus and Complaint Analytics screens](portfolio/assets/work-hero.png)](portfolio/README.md)
 
-### Rayan Filfilan
+### Rayan
 
 Computer Science student at **Umm Al-Qura University**, Makkah. I build web apps for service operations: inspections, requests, complaints and reporting.
 
