@@ -1,4 +1,4 @@
-[![Rayan, a Computer Science student in Makkah, with screens from two live demos: the sign-in page of the housing operations platform and the pilgrim portal on a phone](portfolio/assets/hero-demo.png)](portfolio/README.md)
+[![Rayan, a Computer Science student in Makkah, with screens from two live demos: the sign-in page of the housing operations platform, and the welcome and packages screens of the pilgrim portal](portfolio/assets/hero-pilgrim.png)](portfolio/README.md)
 
 ### Rayan
 
@@ -18,9 +18,11 @@ A platform for housing, inspections, reports and transport in hospitality center
 An app for service packages, registration, a pilgrim portal and an admin dashboard. It covers registration, requests and follow-up between pilgrims and the staff supporting them. In the demo you can upload a document from the pilgrim portal.
 [Live Demo](https://pilgrim-journey-portal-demo.vercel.app/) · [Demo pilgrim sign-in](https://pilgrim-journey-portal-demo.vercel.app/demo/pilgrim) · [Case Study](portfolio/rakeen-plus.md)
 
-<p align="center"><a href="portfolio/rakeen-plus.md"><img src="portfolio/assets/pilgrim-demo.jpg" width="100%" alt="Pilgrim Journey Portal on a phone: home, documents and journey log"></a></p>
+<p align="center"><img src="portfolio/assets/pilgrim-onboarding.jpg" width="100%" alt="Pilgrim Journey Portal onboarding in Arabic: language, country, welcome screen and guided tour"></p>
+<p align="center"><img src="portfolio/assets/pilgrim-booking.jpg" width="100%" alt="Pilgrim Journey Portal in Arabic: packages, package details, registration step 1 of 5 and help center"></p>
+<p align="center"><img src="portfolio/assets/pilgrim-portal.jpg" width="75%" alt="Pilgrim portal after sign-in: my portal, document upload and journey log"></p>
 
-The housing and pilgrim screenshots were taken from the live demos on 10 Dec 2026, and the complaints dashboard from a local run with demo data. Both demos run on Vercel with synthetic data, and the source code is private. They are built with Next.js, TypeScript, Prisma and Turso. They are independent projects that you can try, not systems adopted or run by Mashariq, and they hold no real pilgrim data.
+The housing and pilgrim screenshots were taken from the live demos on 10 Dec 2026 (onboarding, packages and registration need no sign-in), and the complaints dashboard from a local run with demo data. Both demos run on Vercel with synthetic data, and the source code is private. They are built with Next.js, TypeScript, Prisma and Turso. They are independent projects that you can try, not systems adopted or run by Mashariq, and they hold no real pilgrim data.
 
 #### More projects
 
