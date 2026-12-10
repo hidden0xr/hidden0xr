@@ -1,4 +1,4 @@
-[![Rayan, a Computer Science student in Makkah, with screens from three web app prototypes: a housing operations site, a pilgrim portal on a phone, and a complaints dashboard](portfolio/assets/hero.png)](portfolio/README.md)
+[![Rayan, a Computer Science student in Makkah, with screens from two live demos: the sign-in page of the housing operations platform and the pilgrim portal on a phone](portfolio/assets/hero-demo.png)](portfolio/README.md)
 
 ### Rayan
 
@@ -12,15 +12,15 @@ I'm a Computer Science student at **Umm Al-Qura University** in Makkah, and duri
 A platform for housing, inspections, reports and transport in hospitality centers. It supports on-site inspections, follow-up and reporting. In the demo you can start a bus trip, check in and finish it, and upload a bus photo.
 [Live Demo](https://housing-field-ops-demo.vercel.app/) · [Case Study](portfolio/mishraf.md)
 
-<p align="center"><a href="portfolio/mishraf.md"><img src="portfolio/assets/mishraf-site-desktop.jpg" width="100%" alt="Product site for the housing operations platform, in Arabic"></a></p>
+<p align="center"><a href="portfolio/mishraf.md"><img src="portfolio/assets/housing-demo.jpg" width="100%" alt="Sign-in page of the Housing Operations Monitor demo, with demo accounts"></a></p>
 
 **Pilgrim Journey Portal | مسار الضيف** (formerly Rakeen Plus)
 An app for service packages, registration, a pilgrim portal and an admin dashboard. It covers registration, requests and follow-up between pilgrims and the staff supporting them. In the demo you can upload a document from the pilgrim portal.
 [Live Demo](https://pilgrim-journey-portal-demo.vercel.app/) · [Demo pilgrim sign-in](https://pilgrim-journey-portal-demo.vercel.app/demo/pilgrim) · [Case Study](portfolio/rakeen-plus.md)
 
-<p align="center"><a href="portfolio/rakeen-plus.md"><img src="portfolio/assets/rakeen-plus-packages-en.jpg" width="60%" alt="Pilgrim portal package list on a phone, English"></a></p>
+<p align="center"><a href="portfolio/rakeen-plus.md"><img src="portfolio/assets/pilgrim-demo.jpg" width="100%" alt="Pilgrim Journey Portal on a phone: home, documents and journey log"></a></p>
 
-The screenshots come from earlier builds of the same prototypes, with demo data. Both demos run on Vercel with synthetic data, and the source code is private. They are built with Next.js, TypeScript, Prisma and Turso. They are independent projects that you can try, not systems adopted or run by Mashariq, and they hold no real pilgrim data.
+The housing and pilgrim screenshots were taken from the live demos on 10 Dec 2026, and the complaints dashboard from a local run with demo data. Both demos run on Vercel with synthetic data, and the source code is private. They are built with Next.js, TypeScript, Prisma and Turso. They are independent projects that you can try, not systems adopted or run by Mashariq, and they hold no real pilgrim data.
 
 #### More projects
 
