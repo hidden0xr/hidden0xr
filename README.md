@@ -4,17 +4,23 @@
 
 I'm a Computer Science student at **Umm Al-Qura University** in Makkah, and during **Hajj 1447H (2026)** I worked in the field on pilgrim service operations with **Mashariq**. That experience got me building web apps that solve operational problems, and I'm looking for a **software engineering** co-op where I can keep building useful digital products.
 
+[Housing Operations Monitor demo](https://housing-field-ops-demo.vercel.app/) · [Pilgrim Journey Portal demo](https://pilgrim-journey-portal-demo.vercel.app/) · [All case studies](portfolio/README.md) · [LinkedIn](https://www.linkedin.com/in/rfilfilan/)
+
 ### Selected work
 
 **Housing Operations Monitor | مرصد الإسكان** (formerly Mishraf)
 A platform for housing, inspections, reports and transport in hospitality centers. It supports on-site inspections, follow-up and reporting. In the demo you can start a bus trip, check in and finish it, and upload a bus photo.
 [Live Demo](https://housing-field-ops-demo.vercel.app/) · [Case Study](portfolio/mishraf.md)
 
+<p align="center"><a href="portfolio/mishraf.md"><img src="portfolio/assets/mishraf-site-desktop.jpg" width="100%" alt="Product site for the housing operations platform, in Arabic"></a></p>
+
 **Pilgrim Journey Portal | مسار الضيف** (formerly Rakeen Plus)
 An app for service packages, registration, a pilgrim portal and an admin dashboard. It covers registration, requests and follow-up between pilgrims and the staff supporting them. In the demo you can upload a document from the pilgrim portal.
 [Live Demo](https://pilgrim-journey-portal-demo.vercel.app/) · [Demo pilgrim sign-in](https://pilgrim-journey-portal-demo.vercel.app/demo/pilgrim) · [Case Study](portfolio/rakeen-plus.md)
 
-Both demos run on Vercel with synthetic data, and the source code is private. They are built with Next.js, TypeScript, Prisma and Turso. They are independent projects that you can try, not systems adopted or run by Mashariq, and they hold no real pilgrim data.
+<p align="center"><a href="portfolio/rakeen-plus.md"><img src="portfolio/assets/rakeen-plus-packages-en.jpg" width="60%" alt="Pilgrim portal package list on a phone, English"></a></p>
+
+The screenshots come from earlier builds of the same prototypes, with demo data. Both demos run on Vercel with synthetic data, and the source code is private. They are built with Next.js, TypeScript, Prisma and Turso. They are independent projects that you can try, not systems adopted or run by Mashariq, and they hold no real pilgrim data.
 
 #### More projects
 
@@ -23,6 +29,8 @@ Both demos run on Vercel with synthetic data, and the source code is private. Th
 | **[Customer Complaint Analytics](portfolio/customer-complaint-analytics.md)** | Complaint categories, filters and Excel export, in two languages | Dashboard prototype · private code |
 | **[Raqeeb 4.0](portfolio/raqeeb-4.md)** | MQTT telemetry and anomaly alerts on simulated equipment data | Experimental prototype |
 | **[EcoTwin](portfolio/ecotwin.md)** | Energy scenarios for buildings on a map | Team lead · hackathon 2025 |
+
+<p align="center"><a href="portfolio/customer-complaint-analytics.md"><img src="portfolio/assets/complaints-dashboard-ar.jpg" width="100%" alt="Customer Complaint Analytics dashboard in Arabic with city and type charts"></a></p>
 
 Each case study shows screenshots, what the evidence supports, and what is still unverified. [All case studies](portfolio/README.md)
 
