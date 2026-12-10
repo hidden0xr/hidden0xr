@@ -8,9 +8,9 @@ I'm a Computer Science student at **Umm Al-Qura University** in Makkah, and duri
 
 ### Selected work
 
-**Housing Operations Monitor | مرصد الإسكان** (formerly Mishraf)
-A platform for housing, inspections, reports and transport in hospitality centers. It supports on-site inspections, follow-up and reporting. In the demo you can start a bus trip, check in and finish it, and upload a bus photo.
-[Live Demo](https://housing-field-ops-demo.vercel.app/) · [Case Study](portfolio/mishraf.md)
+**Housing Operations Monitor | مرصد الإسكان**
+A platform for housing, inspections, reports and transport in hospitality centers. It puts the 80 hotel checks a center makes each day, with their photos and reports, in one record instead of paper forms and a WhatsApp group. In the demo you can start a bus trip, check in and finish it, and upload a bus photo.
+[Live Demo](https://housing-field-ops-demo.vercel.app/) · [Case Study](portfolio/housing-operations-monitor.md)
 
 <p align="center"><img src="portfolio/assets/housing-operations.jpg" width="100%" alt="Housing Operations Monitor desktop screens in Arabic: daily dashboard, daily assignments, inspection record and form templates"></p>
 
@@ -21,9 +21,9 @@ A platform for housing, inspections, reports and transport in hospitality center
 <p align="center"><img src="portfolio/assets/housing-mobile.jpg" width="100%" alt="Phone screens for field staff and the bus guide: today's sites, route planner, new inspection, inspection actions, bus trip, bus details and photos"></p>
 </details>
 
-**Pilgrim Journey Portal | مسار الضيف** (formerly Rakeen Plus)
+**Pilgrim Journey Portal | مسار الضيف**
 An app for service packages, registration, a pilgrim portal and an admin dashboard. It covers registration, requests and follow-up between pilgrims and the staff supporting them. In the demo you can upload a document from the pilgrim portal.
-[Live Demo](https://pilgrim-journey-portal-demo.vercel.app/) · [Demo pilgrim sign-in](https://pilgrim-journey-portal-demo.vercel.app/demo/pilgrim) · [Case Study](portfolio/rakeen-plus.md)
+[Live Demo](https://pilgrim-journey-portal-demo.vercel.app/) · [Demo pilgrim sign-in](https://pilgrim-journey-portal-demo.vercel.app/demo/pilgrim) · [Case Study](portfolio/pilgrim-journey-portal.md)
 
 <p align="center"><img src="portfolio/assets/pilgrim-onboarding.jpg" width="100%" alt="Pilgrim Journey Portal onboarding in Arabic: language, country, welcome screen and guided tour"></p>
 

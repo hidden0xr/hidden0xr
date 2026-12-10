@@ -8,8 +8,8 @@ The links below are public case studies, not links to confidential application c
 
 | Case study | Question behind the work | What to look for |
 | --- | --- | --- |
-| [Mishraf — digital inspection workflows](mishraf.md) | How could inspection, follow-up, signatures, and reporting become easier to track? | Workflow modelling, roles, evidence, and audit readiness |
-| [Rakeen Plus — pilgrim service workflows](rakeen-plus.md) | How could teams support requests and coordinate service follow-up digitally? | Operational needs, app architecture, data safety |
+| [Housing Operations Monitor](housing-operations-monitor.md) · [live demo](https://housing-field-ops-demo.vercel.app/) | Can 80 hotel checks a day live in one record instead of paper and a WhatsApp group? | 6 roles, 19 screens, inspections, reports, transport |
+| [Pilgrim Journey Portal](pilgrim-journey-portal.md) · [live demo](https://pilgrim-journey-portal-demo.vercel.app/) | Can a direct-Hajj pilgrim follow a request without calling the center? | Onboarding, 5-step registration, pilgrim portal |
 | [Customer Complaint Analytics](customer-complaint-analytics.md) | How can service data reveal recurring problems and unresolved cases? | Charts, categorization, data validity |
 
 ## Data, monitoring and teamwork
