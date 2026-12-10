@@ -17,7 +17,7 @@ The links below are public case studies, not links to confidential application c
 | Case study | Question behind the work | What to look for |
 | --- | --- | --- |
 | [Raqeeb 4.0 — industrial monitoring](raqeeb-4.md) | Can simulated sensor readings help explore early warnings and operating losses? | MQTT, dashboards, anomaly experiments; not deployed |
-| [EcoTwin — geospatial hackathon](ecotwin.md) | What can a team explore by combining location-based thinking with technology? | Team leadership and documented participation |
+| [EcoTwin, geospatial hackathon](ecotwin.md) | Can a decision maker test a building energy upgrade on a map before paying for it? | Team lead, working prototype on mock data, GEOSA certificate |
 
 ## Current engineering priority
 

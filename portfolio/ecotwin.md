@@ -1,24 +1,54 @@
-# EcoTwin — Virtual Geospatial Hackathon
+# EcoTwin: Real-time Energy Savings Simulator for Smart Cities
 
-**Role:** Project team leader  
-**Event:** Virtual Geospatial Hackathon, 17–18 August 2025  
-**Recognition:** Certificate of appreciation for participation and team leadership, issued 19 August 2025.
+**Event:** Geospatial Hackathon, 17 and 18 August 2025  
+**Team:** Rayan Filfilan (team lead) and Mohannad Ali Al-Thaqafi  
+**Recognition:** Certificate of appreciation from the General Authority for Survey and Geospatial Information (GEOSA), issued 19 August 2025  
+**Status:** Hackathon prototype running on mock data. Not deployed, not used by a municipality.
 
-## Why I include it
+## Problem
 
-This experience reflects my interest in combining technical ideas, geography, teamwork, and communication. It is relevant to my current interest in geographic information systems (GIS), although it does **not** make me an experienced GIS engineer.
+Municipalities and developers have few interactive tools for estimating what an energy upgrade will save before they pay for it. Most estimates come from general reports or long studies, not from the building or neighbourhood in front of them.
 
-## What I can substantiate
+## What we built
 
-I led the EcoTwin project team during the event and received a certificate of appreciation for participation. This is **not a claim of winning the hackathon**, creating a commercial product, or deploying a geospatial platform.
+A bilingual (Arabic and English) web prototype that places buildings on an interactive city map and lets a decision maker try energy interventions:
 
-## What I am developing from the experience
+- Thermal insulation, solar panels, green roofs, HVAC upgrades and smart systems, set as a percentage (0 to 100%) or switched on and off.
+- For each scenario the engine returns energy saved (kWh), cost in SAR, CO2 reduction, ROI, payback period and lifetime savings.
+- A dashboard and analytics view summarise savings across buildings and districts.
 
-- Explaining a technical concept clearly to a mixed audience
-- Coordinating work within a time-limited challenge
-- Learning how location information could support operational decisions
-- Improving from ideas and presentations toward reproducible technical evidence
+**Stack:** Next.js with i18n, Mapbox GL, Node.js.
 
-A public source repository or verified live demo is not linked here because one has not been established for this project.
+## How the simulation works
+
+The engine is deterministic: the same inputs always give the same result. It uses stated assumptions:
+
+| Assumption | Value |
+| :--- | :--- |
+| Electricity cost | 0.18 SAR per kWh |
+| Emissions | 0.4 kg CO2 per kWh |
+| Intervention lifetime | 5 years |
+| Diminishing factor when combining interventions | 0.9 |
+| Maximum total saving | 85% |
+
+Core formulas: energy saved = baseline × saving %, cost = area × intensity × unit cost, CO2 = kWh saved × 0.4 / 1000. Tests cover energy, cost, ROI, CO2, payback and edge cases.
+
+### Worked example from the pitch
+
+A full HVAC upgrade on a building using 1,000,000 kWh a year:
+
+- Energy saved: 35% = 350,000 kWh a year, worth 63,000 SAR a year.
+- Cost: 10,000 m² × 45 SAR = 450,000 SAR.
+- Five-year savings: 315,000 SAR, so ROI is −30% and payback is about 86 months.
+
+The engine shows this upgrade as a loss over its lifetime. Flagging upgrades that do not pay back is part of what the tool is for.
+
+## My role
+
+I led the team and the pitch: problem framing, scope for a two-day event, the simulation assumptions and the presentation in Arabic and English.
+
+## Limits
+
+The numbers come from mock data and the assumptions above. The pitch mentions a 20 to 30% reduction potential; that is a projection, not a measured result.
 
 [Portfolio overview](README.md) · [LinkedIn](https://www.linkedin.com/in/rfilfilan/)

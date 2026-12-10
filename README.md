@@ -43,7 +43,7 @@ The housing and pilgrim screenshots were taken from the live demos on 10 Dec 202
 | :--- | :--- | :--- |
 | **[Customer Complaint Analytics](portfolio/customer-complaint-analytics.md)** | Complaint categories, filters and Excel export, in two languages | Dashboard prototype · private code |
 | **[Raqeeb 4.0](portfolio/raqeeb-4.md)** | MQTT telemetry and anomaly alerts on simulated equipment data | Experimental prototype |
-| **[EcoTwin](portfolio/ecotwin.md)** | Energy scenarios for buildings on a map | Team lead · hackathon 2025 |
+| **[EcoTwin](portfolio/ecotwin.md)** | Digital-twin simulator: try energy upgrades on buildings on a map and see kWh, SAR, CO2 and payback | Team lead · GEOSA certificate · hackathon 2025 |
 
 <p align="center"><a href="portfolio/customer-complaint-analytics.md"><img src="portfolio/assets/complaints-dashboard-ar.jpg" width="100%" alt="Customer Complaint Analytics dashboard in Arabic with city and type charts"></a></p>
 
@@ -56,7 +56,7 @@ Java · JavaScript · TypeScript · React · Next.js · Node.js · SQL · Postgr
 ### Experience
 
 - **Hajj operations, 2026.** Customer service and field coordination with the Mashariq team. The center I worked in was responsible for **1,874 pilgrims**. This is a team-wide figure, not an individual one.
-- **GeoHackathon, 2025.** Led the EcoTwin team and received a certificate of appreciation.
+- **Geospatial Hackathon, 2025.** Led the EcoTwin team; certificate of appreciation from GEOSA.
 
 ### Next
 
